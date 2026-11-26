@@ -7,7 +7,7 @@ Tudo roda em **simulação**: circuito no [Wokwi](https://wokwi.com) e visualiza
 
 - **Autora:** Marcella Eduarda dos Santos — RA 10722079
 - **ODS:** 3 — Saúde e Bem-Estar
-- **Vídeo (YouTube, não listado):** `[ID-DO-VIDEO]`
+- **Vídeo (YouTube, não listado):(https://youtu.be/Mpq-Kd0QBec)
 - **Artigo:** ver PDF entregue na plataforma da disciplina
 
 ## Estrutura
